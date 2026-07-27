@@ -1,23 +1,22 @@
 {
   "name": "morning-challenge-traffic-lights",
   "version": "1.0.0",
-  "description": "**Author**: [@finnhodgkin](https://github.com/finnhodgkin)",
+  "description": "Traffic light callback morning challenge — chain setTimeout callbacks to animate two traffic lights",
   "main": "script.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "live": "live-server"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/finnhodgkin/morning-challenge-traffic-lights.git"
+    "url": "git+https://github.com/bootcamp-we-have-at-home/morning-challenge-traffic-lights.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/finnhodgkin/morning-challenge-traffic-lights/issues"
+    "url": "https://github.com/bootcamp-we-have-at-home/morning-challenge-traffic-lights/issues"
   },
-  "homepage": "https://github.com/finnhodgkin/morning-challenge-traffic-lights#readme",
+  "homepage": "https://github.com/bootcamp-we-have-at-home/morning-challenge-traffic-lights#readme",
   "dependencies": {
-    "live-server": "^1.2.0"
+    "live-server": "^1.2.2"
   }
 }
